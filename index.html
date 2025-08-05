@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IvyPop</title>
+  <link rel="icon" href="IvyPop-Icono.png" type=".png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Redes sociales -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/_ivypop?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><img src="Ig-Logo.png" alt="Instagram"></a>
+    <a href="https://wa.link/0vkylu"><img src="Wsp-Logo.png" alt="WhatsApp"></a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="IvyPop-Icono.png" alt="Logo" height="40"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">What is Dirty Soda?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item language-switcher">
+            <button onclick="switchLanguage('en')">EN</button>/<button onclick="switchLanguage('es')">ES</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About -->
+<section id="about" class="container py-5 mt-5 fade-in">
+  <div class="row align-items-center">
+    <!-- Imagen izquierda -->
+    <div class="col-md-5 text-center text-md-start mb-4 mb-md-0">
+      <img src="IvyPop-Logo.png" alt="Dirty Soda" class="animated-float img-fluid" width="300">
+    </div>
+
+    <!-- Texto derecha -->
+    <div class="col-md-7 text-center text-md-start">
+      <h2 data-en="Have you ever heard of Dirty soda?" data-es="¿Has oído hablar de Dirty Soda?">
+        Have you ever heard of Dirty soda?
+      </h2>
+      <p data-en="Dirty soda is a fun, flavored soft drink that’s typically made by mixing Soda, Cream or half-and-half, Flavored syrups & sometimes even lime juice or fruit purees. It started gaining popularity in Utah and surrounding states, especially among communities that avoid alcohol and coffee, and it’s become a trendy, customizable treat. Give it a try.. you won’t regret it." 
+         data-es="La Dirty Soda es una divertida bebida refrescante con sabor, que normalmente se prepara mezclando refresco, crema o mitad y mitad, jarabes con sabor y a veces incluso jugo de lima o puré de frutas. Comenzó a ganar popularidad en Utah y los estados cercanos, especialmente entre comunidades que evitan el alcohol y el café, y se ha convertido en una delicia personalizable y de moda. ¡Pruébala… no te arrepentirás!">
+        Dirty soda is a fun, flavored soft drink that’s typically made by mixing Soda, Cream or half-and-half, Flavored syrups & sometimes even lime juice or fruit purees.<br>
+        It started gaining popularity in Utah and surrounding states, especially among communities that avoid alcohol and coffee, and it’s become a trendy, customizable treat.<br>
+        Give it a try… you won’t regret it.
+      </p>
+    </div>
+  </div>
+</section>
+
+  <!-- Menu -->
+  <section id="menu" class="container py-5 fade-in">
+    <h2 class="text-center" data-en="Menu" data-es="Menú">Menu</h2>
+    <div class="row g-4">
+      <div class="col-md-3 text-center">
+        <img src="The Island Burst.png" alt="The Island Burst" class="menu-img">
+        <h5>The Island Burst</h5>
+        <p data-en="Sprite, watermelon, pineapple, topped with half & half." data-es="Sprite, sandía, piña, cubierto con mitad y mitad.">Sprite, watermelon, pineapple, topped with half & half.</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="Tropicoqueta.png" alt="Tropicoqueta" class="menu-img">
+        <h5>Tropicoqueta</h5>
+        <p data-en="Dr Pepper, cherry, vainilla, fresh lime, coconut creamer." data-es="Dr Pepper, cereza, vainilla, lima fresca, crema de coco.">Dr Pepper, cherry, vainilla, fresh lime, coconut creamer.</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="The OG.png" alt="The OG" class="menu-img">
+        <h5>The OG</h5>
+        <p data-en="Coke, cherry, sweet cream." data-es="Coca-Cola, cereza, crema dulce.">Coke, cherry, sweet cream.</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="Mizz Razz.png" alt="Mizz Razz" class="menu-img">
+        <h5>Mizz Razz</h5>
+        <p data-en="Dr Pepper, raspberry, coconut creamer." data-es="Dr Pepper, frambuesa, crema de coco.">Dr Pepper, raspberry, coconut creamer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order -->
+  <section id="order" class="container text-center py-5 fade-in">
+    <h2 data-en="Place Your Order" data-es="Haz tu pedido">Place Your Order</h2>
+    <p data-en="🚗 Pick-Up Only 📍Pico Rivera, California" data-es="🚗 Solo para recoger 📍Pico Rivera, California">🚗 Pick-Up Only 📍Pico Rivera, California</p>
+    <a href="https://www.instagram.com/_ivypop?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="btn btn-instagram">Order on Instagram</a>
+    <a href="https://wa.link/0vkylu" class="btn btn-whatsapp">Order on WhatsApp</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 IvyPop. All rights reserved. Page developed by IC Pages.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function switchLanguage(lang) {
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = lang === 'es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
+      });
+    }
+  </script>
+
+  <script>
+  document.addEventListener('mousemove', e => {
+    const sparkle = document.createElement('div');
+    sparkle.classList.add('sparkle');
+    sparkle.style.left = (e.clientX - 7) + 'px';
+    sparkle.style.top = (e.clientY - 7) + 'px';
+    document.body.appendChild(sparkle);
+    setTimeout(() => {
+      sparkle.remove();
+    }, 1000);
+  });
+</script>
+
+</body>
+</html>
